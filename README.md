@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WebCars — Frontend
 
-## Getting Started
+> A marketplace for buying and selling new and used cars — browse listings, search by name, view full details and contact sellers directly via WhatsApp.
 
-First, run the development server:
+This is the **Frontend** of the WebCars platform. The backend API is available at [webcars-backend](https://github.com/nathalliavieira/webcars-backend).
+
+---
+
+## 📸 Screenshots
+
+| Home — Car Listing | Car Details |
+|--------------------|-------------|
+| ![Home](.github/images/home.png) | ![Car Details](.github/images/detailsCar.png) |
+
+| Login | Sign Up |
+|-------|---------|
+| ![Login](.github/images/login.png) | ![Sign Up](.github/images/signup.png) |
+
+| Seller Dashboard | Register a Car |
+|------------------|----------------|
+| ![Dashboard](.github/images/dashboard.png) | ![Car Register](.github/images/carRegister.png) |
+
+---
+
+## ✨ Features
+
+- 🔐 Authentication — sign up and login with JWT
+- 🚗 Car listing — browse new and used cars with photo, price, year, km and city
+- 🔍 Search — find cars by name in real time
+- 📋 Car details — full listing page with photo carousel, description and seller info
+- 📱 WhatsApp integration — contact the seller directly from the detail page
+- ➕ Car registration — authenticated users can list their own cars with photos, price, km, year, city and description
+- 🗑️ Delete listing — sellers can remove their own cars from the dashboard
+- 🖥️ Seller dashboard — manage all your active car listings in one place
+
+---
+
+## 🛠️ Tech Stack
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+---
+
+## 🔗 Related Repositories
+
+This project is part of the **WebCars** platform:
+
+| Repository | Description |
+|---|---|
+| **webcars-frontend** (this repo) | Public marketplace UI |
+| [webcars-backend](https://github.com/nathalliavieira/webcars-backend) | REST API with database |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- The [webcars-backend](https://github.com/nathalliavieira/webcars-backend) running locally or deployed
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/nathalliavieira/webcars-frontend.git
+cd webcars-frontend
+
+# Install dependencies
+npm install
+
+# Set up environment variables
+cp copia.env .env.local
+# Edit .env.local with your API URL
+```
+
+### Environment Variables
+
+```env
+NEXT_PUBLIC_API_URL=your_backend_api_url
+```
+
+### Running locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🌐 Live Demo
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+👉 [web-api-cars.vercel.app](https://web-api-cars.vercel.app)
